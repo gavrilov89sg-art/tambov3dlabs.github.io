@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tambov3D Labs — 3D-мастерская в Тамбове. 3D-печать, 3D-сканирование, изготовление пластиковых деталей и небольших партий по всей России.">
+  <meta name="theme-color" content="#101318">
+  <meta property="og:title" content="Tambov3D Labs — 3D-мастерская">
+  <meta property="og:description" content="3D-печать, 3D-сканирование и изготовление пластиковых деталей в Тамбове и по всей России.">
+  <meta property="og:type" content="website">
+  <title>Tambov3D Labs — 3D-мастерская</title>
+  <style>
+    :root{--bg:#080b10;--panel:#171d27;--panel2:#222c39;--text:#ffffff;--muted:#c0cad7;--red:#ff1724;--blue:#0878ff;--line:#354253;--max:1160px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none} .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .top{position:sticky;top:0;z-index:10;background:rgba(14,17,22,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.03em}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;line-height:1.2}
+    .cube{width:43px;height:43px;flex:none}.links{display:flex;gap:22px;color:#c5ced9;font-size:14px}.links a:hover{color:#1685ff}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:10px;font-weight:800;font-size:14px;border:1px solid transparent;transition:.2s}
+    .btn-red{background:var(--red);color:white;box-shadow:0 8px 26px #ed202933}.btn-red:hover{background:#ff3039;transform:translateY(-1px)}
+    .btn-outline{border-color:#0878ff;color:#ffffff;background:#0878ff18}.btn-outline:hover{background:#0878ff35}
+    .hero{padding:76px 0 64px;overflow:hidden;background:radial-gradient(ellipse at 82% 35%,#0878ff45,transparent 39%),radial-gradient(ellipse at 12% 20%,#ff172433,transparent 34%),linear-gradient(135deg,#080b10,#151c26 60%,#080b10)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#dce7f6;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.dot{width:8px;height:8px;background:var(--red);border-radius:50%;box-shadow:0 0 14px var(--red)}
+    h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-.055em;margin:19px 0 22px;max-width:720px}
+    h1 span{color:#1685ff;text-shadow:0 0 28px #0878ff55}.lead{font-size:19px;color:#c0cad6;max-width:610px;margin:0 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.subnote{margin-top:20px;color:#8592a2;font-size:13px}
+    .visual{position:relative;min-height:390px;border:1px solid #ffffff16;border-radius:24px;background:linear-gradient(145deg,#263447,#111722 58%,#080b10);display:grid;place-items:center;overflow:hidden}
+    .visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffff13;border-radius:50%;width:330px;height:330px}.visual:after{width:440px;height:440px}
+    .visual-art{width:min(86%,430px);position:relative;z-index:1;filter:drop-shadow(0 24px 40px #0009)}
+    .visual-label{position:absolute;bottom:20px;left:22px;z-index:2;color:#b8c5d5;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+    section{padding:76px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}
+    h2{font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.04em;margin:0 0 12px}.section-head p{margin:0;color:var(--muted);max-width:590px}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{background:var(--panel);border:1px solid #ffffff12;border-radius:17px;padding:23px;min-height:220px}
+    .card .num{font-size:12px;color:#6faaff;font-weight:900;letter-spacing:.12em}.card h3{margin:18px 0 8px;font-size:20px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .iconbox{width:44px;height:44px;border-radius:12px;background:#075fd0;display:grid;place-items:center;color:#fff;font-size:21px}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.audience{border-radius:20px;padding:30px;background:linear-gradient(145deg,#173b68,#171d27 68%);border:1px solid #ffffff12}.audience.business{background:linear-gradient(145deg,#521b27,#171d27 68%)}
+    .audience h3{font-size:25px;margin:12px 0}.audience p{color:var(--muted);margin:0 0 18px}.audience ul{padding-left:19px;color:#dce3eb;margin:0}.audience li{padding:4px 0}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:step}.step{padding:22px;border-top:2px solid var(--blue);background:#151b23;border-radius:0 0 14px 14px}.step strong{display:block;font-size:17px;margin:10px 0 5px}.step p{margin:0;color:var(--muted);font-size:14px}.step b{color:#70aaff;font-size:13px}
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.work{min-height:210px;border-radius:17px;background:linear-gradient(145deg,#253243,#141a22);border:1px dashed #64748b;display:flex;flex-direction:column;justify-content:end;padding:20px}.work strong{font-size:18px}.work span{color:var(--muted);font-size:13px}
+    .notice{font-size:13px;color:#98a6b6;margin-top:14px}
+    .cta{padding:36px;border-radius:22px;background:linear-gradient(110deg,#075fd0,#17212d 58%,#b91020);border:1px solid #ffffff1a;display:flex;align-items:center;justify-content:space-between;gap:24px}.cta h2{font-size:34px;margin-bottom:8px}.cta p{color:#d0d9e5;margin:0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-card{padding:26px;background:var(--panel);border:1px solid #ffffff12;border-radius:17px}.contact-card h3{margin:0 0 8px}.contact-card p{color:var(--muted);margin:0 0 16px}
+    footer{border-top:1px solid #ffffff12;padding:28px 0;color:#8491a1;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:900px){.links{display:none}.hero-grid{grid-template-columns:1fr}.visual{min-height:320px}.grid{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.wrap{width:min(100% - 28px,var(--max))}.nav{height:66px}.nav>.btn{padding:10px 12px;font-size:12px}.hero{padding:54px 0 42px}.lead{font-size:17px}.visual{min-height:270px}section{padding:55px 0}.section-head{display:block}.grid,.split,.portfolio,.contact-grid{grid-template-columns:1fr}.card{min-height:unset}.process{grid-template-columns:1fr 1fr}.cta{display:block;padding:25px}.cta .btn{margin-top:20px;width:100%}}
+  </style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Tambov3D Labs — главная">
+      <svg class="cube" viewBox="0 0 100 100" role="img" aria-label="Логотип T3D">
+        <polygon points="50,5 93,29 50,53 7,29" fill="#1264d8" stroke="#fff" stroke-width="2"/>
+        <polygon points="7,29 50,53 50,96 7,72" fill="#ed2029" stroke="#fff" stroke-width="2"/>
+        <polygon points="93,29 50,53 50,96 93,72" fill="#1264d8" stroke="#fff" stroke-width="2"/>
+        <text x="50" y="34" text-anchor="middle" fill="white" font-size="25" font-weight="900">T</text>
+        <text x="28" y="72" text-anchor="middle" fill="white" font-size="26" font-weight="900">3</text>
+        <text x="72" y="72" text-anchor="middle" fill="white" font-size="26" font-weight="900">D</text>
+      </svg>
+      <span>Tambov3D Labs<small>3D-мастерская</small></span>
+    </a>
+    <nav class="links"><a href="#services">Услуги</a><a href="#clients">Кому помогаем</a><a href="#works">Наши работы</a><a href="#order">Как заказать</a><a href="#contacts">Контакты</a></nav>
+    <a class="btn btn-red" href="https://vk.ru/tambov3dlabs" target="_blank" rel="noopener">Написать в VK</a>
+  </div>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><i class="dot"></i> Тамбов · Работаем по всей России</div>
+        <h1>От идеи —<br>до готовой <span>детали.</span></h1>
+        <p class="lead">3D-печать, 3D-сканирование и изготовление пластиковых изделий для частных клиентов и предприятий.</p>
+        <div class="actions">
+          <a class="btn btn-red" href="https://vk.ru/tambov3dlabs" target="_blank" rel="noopener">Обсудить заказ в VK ↗</a>
+          <a class="btn btn-outline" href="#services">Посмотреть услуги</a>
+        </div>
+        <p class="subnote">Принимаем готовые 3D-файлы и помогаем оценить возможность изготовления детали по образцу.</p>
+      </div>
+      <div class="visual">
+        <svg class="visual-art" viewBox="0 0 500 430" aria-label="Фирменный куб T3D">
+          <ellipse cx="250" cy="370" rx="150" ry="25" fill="#000" opacity=".35"/>
+          <polygon points="250,35 425,135 250,235 75,135" fill="#1264d8" stroke="#e9f2ff" stroke-width="5"/>
+          <polygon points="75,135 250,235 250,410 75,310" fill="#ed2029" stroke="#e9f2ff" stroke-width="5"/>
+          <polygon points="425,135 250,235 250,410 425,310" fill="#1264d8" stroke="#e9f2ff" stroke-width="5"/>
+          <text x="250" y="153" text-anchor="middle" fill="white" font-size="95" font-weight="900">T</text>
+          <text x="160" y="315" text-anchor="middle" fill="white" font-size="105" font-weight="900">3</text>
+          <text x="340" y="315" text-anchor="middle" fill="white" font-size="105" font-weight="900">D</text>
+        </svg>
+        <div class="visual-label">Изготовление · Точность · Практичность</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow"><i class="dot"></i> Что мы делаем</div><h2>Услуги мастерской</h2><p>Подбираем технологию под задачу, геометрию изделия и предполагаемые условия эксплуатации.</p></div></div>
+      <div class="grid">
+        <article class="card"><div class="iconbox">▧</div><div class="num">01 / FDM</div><h3>3D-печать пластиком</h3><p>Изготовление корпусов, креплений, держателей, прототипов и функциональных деталей.</p></article>
+        <article class="card"><div class="iconbox">◈</div><div class="num">02 / RESIN</div><h3>Фотополимерная печать</h3><p>Детализированные небольшие изделия, миниатюры и элементы со сложной геометрией.</p></article>
+        <article class="card"><div class="iconbox">⌗</div><div class="num">03 / SCAN</div><h3>3D-сканирование</h3><p>Оцифровка физических объектов для фиксации формы и дальнейшей работы с геометрией.</p></article>
+        <article class="card"><div class="iconbox">⚙</div><div class="num">04 / PARTS</div><h3>Детали и малые серии</h3><p>Изготовление замен, нестандартных компонентов и небольших партий по согласованному заданию.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="clients" style="background:#111722">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow"><i class="dot"></i> Кому мы помогаем</div><h2>Работаем с разными задачами</h2><p>Один контакт для разового заказа, опытного образца или небольшой производственной партии.</p></div></div>
+      <div class="split">
+        <div class="audience"><div class="eyebrow">Для частных клиентов</div><h3>Нужна деталь для дома, хобби или ремонта?</h3><p>Поможем оценить, можно ли изготовить изделие на 3D-принтере.</p><ul><li>Замена сломанной пластиковой детали</li><li>Печать по готовому STL-файлу</li><li>Крепления, корпуса и аксессуары</li><li>Фигурки, модели и небольшие изделия</li></ul></div>
+        <div class="audience business"><div class="eyebrow">Для предприятий</div><h3>Нужен прототип или небольшая партия?</h3><p>Обсудим техническую задачу, образец, количество и требования к изделию.</p><ul><li>Прототипирование и проверка формы</li><li>Нестандартные пластиковые компоненты</li><li>Мелкосерийное изготовление</li><li>Повторные заказы по согласованным параметрам</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow"><i class="dot"></i> Портфолио</div><h2>Наши работы</h2><p>Здесь будут реальные фотографии изделий, этапов печати и примеров задач клиентов.</p></div></div>
+      <div class="portfolio">
+        <div class="work"><strong>Функциональные детали</strong><span>Фото ваших готовых изделий добавим сюда</span></div>
+        <div class="work"><strong>3D-сканирование</strong><span>Примеры отсканированных объектов</span></div>
+        <div class="work"><strong>Мелкие серии</strong><span>Фото партий и повторяемых изделий</span></div>
+      </div>
+      <p class="notice">Пока это места-заполнители — мы не выдаём демонстрационные изображения за выполненные заказы мастерской.</p>
+    </div>
+  </section>
+
+  <section id="order" style="background:#111722">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow"><i class="dot"></i> Простой процесс</div><h2>Как заказать</h2><p>Необязательно знать технические термины — достаточно описать задачу и показать изделие.</p></div></div>
+      <div class="process">
+        <div class="step"><b>ШАГ 01</b><strong>Опишите задачу</strong><p>Напишите в VK, что нужно изготовить и для чего.</p></div>
+        <div class="step"><b>ШАГ 02</b><strong>Пришлите материалы</strong><p>Фото, размеры, образец или готовый 3D-файл.</p></div>
+        <div class="step"><b>ШАГ 03</b><strong>Согласуем расчёт</strong><p>Уточним технологию, сроки, стоимость и ограничения.</p></div>
+        <div class="step"><b>ШАГ 04</b><strong>Изготовим заказ</strong><p>После согласования выполним работу и договоримся о доставке или передаче.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div><h2>Есть задача для 3D-мастерской?</h2><p>Пришлите фото или файл — обсудим возможность изготовления.</p></div>
+        <a class="btn btn-red" href="https://vk.ru/tambov3dlabs" target="_blank" rel="noopener">Написать в VK ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow"><i class="dot"></i> Связаться с нами</div><h2>Tambov3D Labs — 3D-мастерская</h2><p>Находимся в Тамбове. Обсуждаем заказы из других регионов России.</p></div></div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>Сообщество ВКонтакте</h3><p>Напишите нам, приложите фотографии, размеры или файл.</p><a class="btn btn-red" href="https://vk.ru/tambov3dlabs" target="_blank" rel="noopener">Открыть VK ↗</a></div>
+        <div class="contact-card"><h3>Заказ и консультация</h3><p>Чтобы уточнить стоимость и сроки, напишите нам в сообщество. Можно приложить фото, размеры или 3D-файл.</p><a class="btn btn-outline" href="https://vk.ru/tambov3dlabs" target="_blank" rel="noopener">Написать мастеру ↗</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Tambov3D Labs — 3D-мастерская</span><span>Тамбов · Работаем по всей России</span><a href="https://vk.ru/tambov3dlabs" target="_blank" rel="noopener">ВКонтакте</a></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
